@@ -1,0 +1,242 @@
+[
+ {
+  "id": 1,
+  "bloc": "Salut !",
+  "q": "Salut ! Ça va ?",
+  "m": "Salut ! Ça va bien, merci. Et toi ?",
+  "hint": "Salut ! / Ça va (bien, pas mal, comme ci comme ça) / Et toi ?",
+  "script": ""
+ },
+ {
+  "id": 2,
+  "bloc": "Salut !",
+  "q": "Moi, c'est Chloé. Et toi, tu t'appelles comment ?",
+  "m": "Moi, c'est Hugo. Enchanté !",
+  "hint": "Moi, c'est… / Je m'appelle… / Enchanté(e) !",
+  "script": ""
+ },
+ {
+  "id": 3,
+  "bloc": "Salut !",
+  "q": "Et ton nom de famille, c'est quoi ?",
+  "m": "Mon nom de famille, c'est Moreno.",
+  "hint": "Mon nom de famille, c'est… / Je m'appelle… + nom",
+  "script": ""
+ },
+ {
+  "id": 4,
+  "bloc": "Salut !",
+  "q": "Pardon, j'ai pas compris. Tu peux l'épeler, s'il te plaît ? Ça s'écrit comment ?",
+  "m": "Oui ! Ça s'écrit M, O, R, E, N, O.",
+  "hint": "Ça s'écrit… / l'alphabet : a, bé, cé, dé, e, effe, gé, ache, i, jé, ka, elle, emme, enne, o, pé…",
+  "script": ""
+ },
+ {
+  "id": 5,
+  "bloc": "Salut !",
+  "q": "T'as quel âge ?",
+  "m": "J'ai douze ans.",
+  "hint": "J'ai … ans.",
+  "script": ""
+ },
+ {
+  "id": 6,
+  "bloc": "Salut !",
+  "q": "Tu habites où ?",
+  "m": "J'habite à Málaga, en Espagne.",
+  "hint": "J'habite à… / en Espagne / en Andalousie",
+  "script": ""
+ },
+ {
+  "id": 7,
+  "bloc": "Ce que j'aime",
+  "q": "Qu'est-ce que tu aimes ?",
+  "m": "J'aime le foot, la musique et les jeux vidéo.",
+  "hint": "J'aime… / le foot, la musique, le cinéma, les jeux vidéo, la pizza",
+  "script": ""
+ },
+ {
+  "id": 8,
+  "bloc": "Ce que j'aime",
+  "q": "Et qu'est-ce que tu n'aimes pas ?",
+  "m": "Je n'aime pas les devoirs et je n'aime pas les épinards.",
+  "hint": "Je n'aime pas… / les devoirs, les légumes, le lundi",
+  "script": ""
+ },
+ {
+  "id": 9,
+  "bloc": "Ce que j'aime",
+  "q": "Qu'est-ce que tu détestes ?",
+  "m": "Je déteste les araignées ! Beurk !",
+  "hint": "Je déteste… / les araignées, les maths, se lever tôt",
+  "script": ""
+ },
+ {
+  "id": 10,
+  "bloc": "Ce que j'aime",
+  "q": "Et qu'est-ce que tu adores, toi ?",
+  "m": "J'adore les pizzas et le chocolat ! C'est trop bon !",
+  "hint": "J'adore… / C'est trop bien ! / C'est trop bon !",
+  "script": ""
+ },
+ {
+  "id": 11,
+  "bloc": "Mes animaux et mes couleurs",
+  "q": "Tu as un animal à la maison ?",
+  "m": "Oui, j'ai un animal à la maison.",
+  "hint": "Oui, j'ai… / Non, je n'ai pas d'animal.",
+  "script": ""
+ },
+ {
+  "id": 12,
+  "bloc": "Mes animaux et mes couleurs",
+  "q": "C'est quoi comme animal ? Il s'appelle comment ?",
+  "m": "J'ai un chien. Il s'appelle Max.",
+  "hint": "J'ai un chien, un chat, un poisson, un hamster / Il s'appelle… / Elle s'appelle…",
+  "script": ""
+ },
+ {
+  "id": 13,
+  "bloc": "Mes animaux et mes couleurs",
+  "q": "C'est quoi, ta couleur préférée ?",
+  "m": "Ma couleur préférée, c'est le bleu.",
+  "hint": "Ma couleur préférée, c'est le… / rouge, bleu, vert, jaune, noir, blanc, rose",
+  "script": ""
+ },
+ {
+  "id": 14,
+  "bloc": "Mon collège et ma famille",
+  "q": "Il s'appelle comment, ton institut ?",
+  "m": "Mon institut s'appelle IES Al-Ándalus.",
+  "hint": "Mon institut s'appelle… / Je suis en première année d'ESO",
+  "script": ""
+ },
+ {
+  "id": 15,
+  "bloc": "Mon collège et ma famille",
+  "q": "Ton père, il s'appelle comment ? (Tu peux inventer un prénom !)",
+  "m": "Mon père s'appelle Javier.",
+  "hint": "Mon père s'appelle…",
+  "script": ""
+ },
+ {
+  "id": 16,
+  "bloc": "Mon collège et ma famille",
+  "q": "Et ta mère, elle s'appelle comment ?",
+  "m": "Ma mère s'appelle Carmen.",
+  "hint": "Ma mère s'appelle…",
+  "script": ""
+ },
+ {
+  "id": 17,
+  "bloc": "Mon collège et ma famille",
+  "q": "Il fait quoi comme métier, ton père ?",
+  "m": "Mon père est ingénieur.",
+  "hint": "Il est… / professeur, médecin, infirmier, avocat, cuisinier, commerçant",
+  "script": ""
+ },
+ {
+  "id": 18,
+  "bloc": "Mon collège et ma famille",
+  "q": "Et ta mère, elle fait quoi dans la vie ?",
+  "m": "Ma mère est professeure.",
+  "hint": "Elle est… / professeure, médecin, infirmière, avocate, coiffeuse",
+  "script": ""
+ },
+ {
+  "id": 19,
+  "bloc": "Mes contacts",
+  "q": "C'est quoi, ton numéro de téléphone ? (Invente un numéro !)",
+  "m": "C'est le 06 12 34 56 78.",
+  "hint": "C'est le zéro six… / les nombres par deux : douze, trente-quatre, cinquante-six…",
+  "script": ""
+ },
+ {
+  "id": 20,
+  "bloc": "Mes contacts",
+  "q": "Et ton adresse mail, c'est quoi ? (Invente-la !)",
+  "m": "C'est hugo.moreno@gmail.com",
+  "hint": "point (.) / arobase (@) / tiret (-) / tiret bas (_)",
+  "script": ""
+ },
+ {
+  "id": 21,
+  "bloc": "Langues et cultures",
+  "q": "Tu parles quelles langues ? Il y a des mots français qui ressemblent à l'espagnol ?",
+  "m": "Je parle espagnol et un peu anglais. En français, « la musique » ressemble à « la música », et « la famille » à « la familia ».",
+  "hint": "Je parle… / ça ressemble à… / en espagnol, on dit…",
+  "script": ""
+ },
+ {
+  "id": 22,
+  "bloc": "Langues et cultures",
+  "q": "Tu apprends comment le français ? Tu fais quoi quand tu comprends pas un mot ?",
+  "m": "J'écoute des chansons et je regarde des vidéos. Quand je ne comprends pas un mot, je cherche dans le dictionnaire ou je demande à ma prof.",
+  "hint": "J'écoute… / Je regarde… / Je cherche dans le dictionnaire / Je demande à…",
+  "script": ""
+ },
+ {
+  "id": 23,
+  "bloc": "Langues et cultures",
+  "q": "Imagine : un nouvel élève français arrive dans ta classe. Tu lui dis quoi ?",
+  "m": "Je lui dis : « Salut ! Bienvenue ! Tu t'appelles comment ? » Et je lui présente mes copains.",
+  "hint": "Salut ! / Bienvenue ! / Tu t'appelles comment ? / Je te présente…",
+  "script": ""
+ },
+ {
+  "id": 24,
+  "bloc": "Langues et cultures",
+  "q": "Tu connais une ville ou un pays où on parle français ? Tu connais quoi de la France ?",
+  "m": "Je connais Paris, la tour Eiffel et les croissants. On parle français aussi au Canada et au Maroc. J'aimerais visiter Paris !",
+  "hint": "Je connais… / On parle français au / en… / J'aimerais visiter…",
+  "script": ""
+ },
+ {
+  "id": 25,
+  "bloc": "Langues et cultures",
+  "q": "Qu'est-ce qu'on mange au petit-déjeuner chez toi ? Et en France, c'est pareil ou différent ?",
+  "m": "Chez moi, on mange des tartines avec de l'huile d'olive. En France, on mange des croissants et on boit du chocolat chaud. C'est différent, mais c'est bon !",
+  "hint": "Chez moi, on mange… / En France, on mange… / C'est pareil / C'est différent",
+  "script": ""
+ },
+ {
+  "id": 26,
+  "bloc": "Je comprends",
+  "q": "Écoute le message de Chloé. Où elle habite ? Elle a quel âge ? Il s'appelle comment, son chat ?",
+  "m": "Chloé habite à Paris. Elle a douze ans. Son chat s'appelle Mimi.",
+  "hint": "Elle habite à… / Elle a … ans / Son chat s'appelle…",
+  "script": "Chloé : « Salut ! Moi, c'est Chloé. J'ai douze ans et j'habite à Paris avec mes parents et mon chat Mimi. J'adore le foot et je déteste les maths. Et toi ? »"
+ },
+ {
+  "id": 27,
+  "bloc": "Je comprends",
+  "q": "Écoute encore le message de Chloé. Elle parle comme à un ami ou comme à un professeur ? Pourquoi ? Tu aimes son message ?",
+  "m": "Elle parle comme à un copain : elle dit « salut » et « tu ». Oui, j'aime son message. Il est sympa !",
+  "hint": "comme à un copain / comme à un prof / Elle dit « salut » / J'aime… / Il est sympa",
+  "script": "Chloé : « Salut ! Moi, c'est Chloé. J'ai douze ans et j'habite à Paris avec mes parents et mon chat Mimi. J'adore le foot et je déteste les maths. Et toi ? »"
+ },
+ {
+  "id": 28,
+  "bloc": "Je comprends",
+  "q": "Écoute bien : Chloé parle très vite ! Que fais-tu pour comprendre ? Réponds à sa question.",
+  "m": "Pardon, je n'ai pas compris. Tu peux répéter plus lentement, s'il te plaît ? Ah, ma classe ! Je suis en première année d'ESO. Et le mercredi, je fais du foot.",
+  "hint": "Pardon, je n'ai pas compris. / Tu peux répéter, s'il te plaît ? / plus lentement / Je pense que tu parles de…",
+  "script": "Chloé : « Dis donc, t'es en quelle classe, toi ? Et le mercredi après-midi, tu fais quoi comme activité ? »"
+ },
+ {
+  "id": 29,
+  "bloc": "Pour finir",
+  "q": "Tu veux me poser une question, toi aussi ?",
+  "m": "Oui ! Et toi, tu as un animal à la maison ? Tu aimes le foot ?",
+  "hint": "Et toi, … ? / Tu as… ? / Tu aimes… ?",
+  "script": ""
+ },
+ {
+  "id": 30,
+  "bloc": "Pour finir",
+  "q": "Bon, je dois y aller. Salut, à bientôt !",
+  "m": "Salut ! À bientôt ! Bonne journée !",
+  "hint": "Salut ! / À bientôt ! / À demain ! / À plus !",
+  "script": ""
+ }
+]
